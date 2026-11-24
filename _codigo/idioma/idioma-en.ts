@@ -91,6 +91,7 @@ export const EN: Record<string, string> = {
 	Lila: 'Lilac',
 	Bronce: 'Bronze',
 	'XV años': 'Quinceañera',
+	'15 años': 'Quinceañera',
 	Cumpleaños: 'Birthday',
 	Boda: 'Wedding',
 	Grado: 'Graduation',
@@ -101,7 +102,7 @@ export const EN: Record<string, string> = {
 	'Para el día del sí y la fiesta que sigue.': 'For the big "I do" and the party that follows.',
 	Jardín: 'Garden',
 	'Celebraciones al aire libre, frescas y naturales.': 'Outdoor celebrations, fresh and natural.',
-	'Cumpleaños, grados y XV años con mucha rumba.': 'Birthdays, graduations and quinceañeras with plenty of dancing.',
+	'Cumpleaños, grados y 15 años con mucha rumba.': 'Birthdays, graduations and quinceañeras with plenty of dancing.',
 	'Playa, piscina y celebraciones de verano.': 'Beach, pool and summer celebrations.',
 	'Baby showers y celebraciones infantiles.': "Baby showers and kids' celebrations.",
 	Tierno: 'Sweet',
@@ -192,7 +193,7 @@ export const EN: Record<string, string> = {
 		'With your account you save your designs, place your order and approve the final artwork, all in one place.',
 	'Ya tengo cuenta': 'I already have an account',
 	'Samar Padridin | Sandalias personalizadas para eventos': 'Samar Padridin | Personalized sandals for events',
-	'Sandalias personalizadas para bodas, XV años, cumpleaños, baby showers y eventos empresariales. Crea tu cuenta, diseña la tuya con simulación en vivo y haz tu pedido. Cali, Colombia.':
+	'Sandalias personalizadas para bodas, 15 años, cumpleaños, baby showers y eventos empresariales. Crea tu cuenta, diseña la tuya con simulación en vivo y haz tu pedido. Cali, Colombia.':
 		'Personalized sandals for weddings, quinceañeras, birthdays, baby showers and corporate events. Create your account, design yours with a live preview and place your order. Cali, Colombia.',
 	'Crea tu cuenta': 'Create your account',
 	'Regístrate en un minuto para guardar tus diseños y seguir tus pedidos.': 'Sign up in a minute to save your designs and track your orders.',
@@ -283,7 +284,7 @@ export const EN: Record<string, string> = {
 	'Diseñar unas así': 'Design a pair like these',
 	'Pedir algo parecido por WhatsApp': 'Ask for something similar on WhatsApp',
 	'Galería | Samar Padridin': 'Gallery | Samar Padridin',
-	'Diseños reales de sandalias personalizadas Samar para bodas, XV años y fiestas. Mira cómo se hizo cada uno y vive su noche.':
+	'Diseños reales de sandalias personalizadas Samar para bodas, 15 años y fiestas. Mira cómo se hizo cada uno y vive su noche.':
 		'Real Samar personalized sandal designs for weddings, quinceañeras and parties. See how each one was made and live its night.',
 	'Canastas en la pista': 'Baskets on the dance floor',
 	'Las canastas llegan a la pista con los pares listos, cada uno con su etiqueta. Cada quien busca su talla y sigue bailando.':
@@ -741,6 +742,7 @@ export const EN: Record<string, string> = {
 	'La que pone a todos a bailar': 'The one that gets everyone dancing',
 	'tu boda': 'your wedding',
 	'tus XV años': 'your quinceañera',
+	'tus 15 años': 'your quinceañera',
 	'tu cumpleaños': 'your birthday',
 	'tu grado': 'your graduation',
 	'tu baby shower': 'your baby shower',
@@ -1118,7 +1120,9 @@ const QUIEN: [RegExp, string][] = [
 	[/^la boda de (.+)$/, "$1's wedding"],
 	[/^tu boda$/, 'your wedding'],
 	[/^los XV años de (.+)$/, "$1's quinceañera"],
+	[/^los 15 años de (.+)$/, "$1's quinceañera"],
 	[/^tus XV años$/, 'your quinceañera'],
+	[/^tus 15 años$/, 'your quinceañera'],
 	[/^el cumpleaños de (.+)$/, "$1's birthday"],
 	[/^tu cumpleaños$/, 'your birthday'],
 	[/^el grado de (.+)$/, "$1's graduation"],
@@ -1141,7 +1145,7 @@ const dias = (n: string) => (n === '1' ? 'day' : 'days');
 
 export const EN_PATRONES: Patron[] = [
 	[/^(.+) \| Samar Padridin$/, (m, t) => t(m[1]) + ' | Samar Padridin'],
-	[/^(la boda de|los XV años de|el cumpleaños de|el grado de|el baby shower de|la celebración de) (.+)$/, (m) => quien(m[0])],
+	[/^(la boda de|los XV años de|los 15 años de|el cumpleaños de|el grado de|el baby shower de|la celebración de) (.+)$/, (m) => quien(m[0])],
 	[/^Pregunta (\d+) de (\d+)$/, (m) => 'Question ' + m[1] + ' of ' + m[2]],
 	[
 		/^Desde (\d+) pares\. El precio por par baja según la cantidad total de tu pedido\.$/,
