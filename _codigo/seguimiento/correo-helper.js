@@ -1,7 +1,7 @@
 		// --- correo (este bloque se repite en cada manejador porque en PocketBase cada uno corre aislado)
 		const SITIO = "https://samarpadridin.live";
 		const AVISOS = "hello@samarpadridin.com"; // a dónde llegan los avisos para el equipo Samar
-		const WHATSAPP_SAMAR = "573165379169";
+		const WHATSAPP_SAMAR = "14252874027";
 		const esc = (s) => String(s === null || s === undefined ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 		const MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"];
 		const DIAS = ["domingo", "lunes", "martes", "miércoles", "jueves", "viernes", "sábado"];
@@ -43,7 +43,7 @@
 				h += '<p style="margin:18px 0 6px"><a href="' + esc(boton.url) + '" style="display:inline-block;background:#111111;color:#ffffff;text-decoration:none;padding:13px 22px;border-radius:8px;font-weight:bold;font-size:15px">' + esc(boton.texto) + "</a></p>";
 			}
 			h += "</div>";
-			h += '<div style="padding:14px 24px;background:#faf9fd;color:#6b6480;font-size:12px;line-height:1.5">Samar Padridin · sandalias personalizadas · Cali, Colombia<br>¿Dudas? Escríbenos por WhatsApp: <a href="https://wa.me/' + WHATSAPP_SAMAR + '" style="color:#3d0097">+57 316 5379169</a></div>';
+			h += '<div style="padding:14px 24px;background:#faf9fd;color:#6b6480;font-size:12px;line-height:1.5">Samar Padridin · sandalias personalizadas · Cali, Colombia<br>¿Dudas? Escríbenos por WhatsApp: <a href="https://wa.me/' + WHATSAPP_SAMAR + '" style="color:#3d0097">+1 (425) 287-4027</a></div>';
 			h += "</div></div>";
 			return h;
 		};
